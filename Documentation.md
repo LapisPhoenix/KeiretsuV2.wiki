@@ -52,6 +52,11 @@
  <br>**Usage:** `roll [dice]`
  <br>**Aliases:** ['dice']
 
+### bomb
+**Description:** This message will explode in 5 seconds!!!
+<br>**Usage:** `bomb`
+<br>**Aliases:** []
+
 
 ---
 <br>
@@ -108,6 +113,21 @@
 ### uptime
 **Description:** Shows the bot's uptime in format `HH:MM:SS`
 <br>**Usage:** `uptime`
+<br>**Aliases:** []
+
+### download
+**Description:** Links to this github
+<br>**Usage:** `download`
+<br>**Aliases:** []
+
+### watch
+**Description:** Whitelists a channel to be logged for any deleted or edited messages
+<br>**Usage:** `watch [channel_id]`
+<br>**Aliases:** []
+
+## unwatch
+**Description:** Unwhitelists a channel to be logged for any deleted or edited messages if channel was whitelisted before
+<br>**Usage:** `unwatch [channel_id]`
 <br>**Aliases:** []
 
 ---
