@@ -105,4 +105,9 @@
  <br>**Usage:** `generate_markdown`
  <br>**Aliases:** []
 
+### uptime
+**Description:** Shows the bot's uptime in format `HH:MM:SS`
+<br>**Usage:** `uptime`
+<br>**Aliases:** []
+
 ---
