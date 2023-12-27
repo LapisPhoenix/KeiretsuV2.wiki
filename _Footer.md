@@ -1,1 +1,1 @@
-[Documentation](https://github.com/LapisPhoenix/KeiretsuV2/wiki/Documentation)
+** **
